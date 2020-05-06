@@ -1,5 +1,3 @@
-# Fimme - navigation made simple
-
 Fimme is meant to provide navigation in the most simplified way, displaying just an arrow pointed to a direction and distance in meters. Whether you need to meet with a friend at a music festival or locate a treasure that you previously buried on a remote island, Fimme will show you the way.
 
 ## Current - offline functionality
