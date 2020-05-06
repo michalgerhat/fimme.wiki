@@ -5,6 +5,7 @@ Fimme is meant to provide navigation in the most simplified way, displaying just
 ## Current - offline functionality
 
 * Activity with list of saved places. User selects a place to get navigated to.
+* Using the device's motion sensors as compass along with location services, Fimme will point in the direction of the selected place.
 * User can add his own places - either fill out the GPS coordinates or use their device's current GPS coordinates.
 * Places are saved to and loaded from a JSON file on the device's internal storage.
 * Places ListView is using a custom Adapter, allowing for deleting saved places.
